@@ -1,5 +1,5 @@
-#ifndef STRUCT_H
-#define STRUCT_H
+#ifndef STACK_H
+#define STACK_H
 
 typedef struct {
     int *arr;
@@ -12,4 +12,5 @@ int stack_peek(Stack* stack, int* num);
 int stack_push(Stack* stack, int num);
 int stack_pop(Stack* stack, int* num);
 void stack_free(Stack* stack);
+
 #endif
