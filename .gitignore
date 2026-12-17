@@ -1,3 +1,5 @@
 main
 list
 *.o
+test_queue
+*.kate-swp
