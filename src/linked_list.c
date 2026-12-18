@@ -2,9 +2,9 @@
 #include "linked_list.h"
 
 void linked_list_init(Linked_list* linked_list){
-    int* head = NULL;
-    int* last = NULL:
-    int count = 0;
+    linked_list->head = NULL;
+    linked_list->last = NULL;
+    linked_list->count = 0;
 }
 
 static Node* node_init(int n){
@@ -27,6 +27,7 @@ int linked_list_add_first(Linked_list* linked_list, int n){
     }
     else{
         linked_list->head->prev = node;
+        node->next = linked_list->head;
     }
     linked_list->head = node;
     linked_list->count++;
@@ -57,7 +58,7 @@ int linked_list_remove_first(Linked_list* linked_list){
 
     Node* tmp = linked_list->head;
     if(linked_list-> count == 1){
-        linked_list->prev = NULL;
+        linked_list->last = NULL;
         linked_list->head = NULL;
     }
     else{
@@ -74,14 +75,14 @@ int linked_list_remove_first(Linked_list* linked_list){
 int linked_list_remove_last(Linked_list* linked_list){
     if(linked_list->count == 0) return -1;
 
-    Node*tmp = linked_list->prev;
+    Node*tmp = linked_list->last;
     if(linked_list->count == 1){
-        linked_list->prev = NULL;
+        linked_list->last = NULL;
         linked_list->head = NULL;
     }
     else{
-        linked_list->prev = tmp->prev;
-        tmp->last->next = NULL;
+        linked_list->last = tmp->prev;
+        tmp->prev->next = NULL;
     }
 
     free(tmp);

@@ -9,6 +9,7 @@ For now every collection stores `int` only. Generic versions may come later.
 - [x] Dynamic array (`List<T>`)
 - [X] Stack (`Stack<T>`)
 - [X] Queue with ring buffer (`Queue<T>`)
+- [X] Doubly linked list (`LinkedList<T>`)
 
 ## Structure
 
