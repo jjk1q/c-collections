@@ -3,3 +3,4 @@ list
 *.o
 test_queue
 *.kate-swp
+test_linked_list
